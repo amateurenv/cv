@@ -113,16 +113,16 @@
       "title": "Диплом",
       "category": "ДИПЛОМНАЯ РАБОТА",
       "visualLabel": "ДИПЛОМНАЯ РАБОТА",
-      "action": "Читать диплом",
-      "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ",
+      "action": "",
+      "actionHint": "",
       "pageTitle": "Дипломная работа"
     },
     "acoustic-map": {
       "title": "Акустическая карта",
       "category": "ИНТЕРАКТИВНЫЙ ПРОЕКТ",
       "visualLabel": "ИНТЕРАКТИВНЫЙ ПРОЕКТ",
-      "action": "Открыть карту",
-      "actionHint": "ИНТЕРАКТИВНО",
+      "action": "",
+      "actionHint": "",
       "pageTitle": "Акустическая карта"
     }
   },
