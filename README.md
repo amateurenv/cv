@@ -100,7 +100,7 @@ server {
 
 ## GitHub Pages
 
-Репозиторий `mironov-cv` подготовлен к публикации содержимого `dist/` через GitHub Actions. После отправки ветки `main` workflow из `.github/workflows/pages.yml` загрузит статический сайт в GitHub Pages. В настройках репозитория в **Settings → Pages → Build and deployment → Source** выберите **GitHub Actions**. Имя репозитория формирует адрес сайта: `https://amateurenv.github.io/mironov-cv/`.
+Репозиторий `cv` публикует содержимое `dist/` через GitHub Actions. После отправки ветки `main` workflow из `.github/workflows/pages.yml` загружает статический сайт в GitHub Pages. Адрес сайта: `https://amateurenv.github.io/cv/`.
 
 Для публичной ссылки репозиторий и страница должны быть доступны посетителям. Поэтому файлы резюме, контакты и материалы проектов будут открываться без входа в GitHub.
 
