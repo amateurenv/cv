@@ -8,3 +8,22 @@
 .site-header .brand span { color: #646b64; }
 .viewer-head h1 { color: #20231f; }
 .viewer-head .viewer-actions a, .viewer-head .actions a { color: #303831; }
+
+/* Extend the header surface and divider to the viewport while keeping its content aligned. */
+.site-header {
+  position: sticky;
+  isolation: isolate;
+  background: transparent;
+  border-bottom: 0;
+}
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  z-index: -1;
+  background: #f8f9f6;
+  border-bottom: 1px solid #dedfd9;
+  pointer-events: none;
+}
