@@ -128,7 +128,7 @@
       var page = 1;
       function updatePage() {
         var number = String(page);
-        var numberWidth = isDocument ? data.diplomaPageNumberWidth : data.slideNumberWidth;
+        var numberWidth = isDocument ? (data.diplomaPageNumberWidth || (id === 'diploma' ? 2 : 0)) : data.slideNumberWidth;
         if (Number.isInteger(numberWidth) && numberWidth > 0 && numberWidth <= 3) number = number.padStart(numberWidth, '0');
         image.src = new URL(template.replace('{page}', number), root).href;
         image.alt = (data.pageTitle || data.title) + ' — ' + (isDocument ? 'страница ' : 'слайд ') + page;
