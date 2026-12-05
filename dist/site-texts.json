@@ -69,7 +69,7 @@
     "market": {
       "title": "Ярмарка Мастеров",
       "category": "ЮЗАБИЛИТИ · АНАЛИЗ",
-      "visualLabel": "АНАЛИЗ ИНТЕРФЕЙСА",
+      "visualLabel": "",
       "action": "Открыть проект",
       "actionHint": "",
       "search": "Поиск в каталоге",

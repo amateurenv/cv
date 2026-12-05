@@ -273,3 +273,91 @@ header.site-header nav, header.site-header .brand { color: #20231f; }
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
 }
+
+
+/* Tighter contact rows on mobile while keeping values centered. */
+@media (max-width: 700px) {
+  .contacts a {
+    min-height: 0;
+    padding-block: 4px;
+    line-height: 1.2;
+  }
+}
+
+/* Shared placement and scale for the preview labels and information cards. */
+.visual > .vk-identity,
+.visual > .market-controls,
+.visual > .checklist,
+.visual > .research-note,
+.visual > .maptag {
+  position: absolute;
+  inset: auto 12px 12px auto;
+  z-index: 3;
+  box-sizing: border-box;
+  width: min(72%, 220px);
+  max-width: 220px;
+  margin: 0;
+  padding: 9px 11px;
+  color: #202720;
+  background: rgba(250, 252, 249, .9);
+  border: 1px solid rgba(255, 255, 255, .92);
+  border-radius: 9px;
+  box-shadow: 0 4px 14px rgba(27, 38, 29, .14);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+.visual > .vk-identity {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  white-space: nowrap;
+}
+.visual .vk-identity .mark { font-size: .9rem; }
+.visual .vk-identity .step { font-size: 1rem; line-height: 1.15; }
+.visual .vk-identity .step small { font-size: .68rem; }
+.visual > .market-controls { display: grid; gap: 5px; }
+.visual .market-controls .search,
+.visual .market-controls .filter {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  font-size: .74rem;
+  line-height: 1.3;
+}
+.visual .market-controls .search { padding-bottom: 5px; }
+.visual .market-controls .filter { padding-top: 4px; }
+.visual .market-controls .filter b { font-size: .82rem; }
+.visual .market-controls .line { height: 2px; margin-top: 1px; }
+.visual > .checklist {
+  display: grid;
+  gap: 5px;
+  font-size: .76rem;
+  line-height: 1.2;
+}
+.visual .checklist i { margin-right: 5px; }
+.visual > .research-note { display: grid; gap: 4px; }
+.visual .research-note span { font-size: .56rem; }
+.visual .research-note strong { font-size: .92rem; line-height: 1.12; }
+.visual .research-note small { font-size: .68rem; line-height: 1.2; }
+.visual > .maptag {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: .64rem;
+  letter-spacing: .07em;
+}
+@media (max-width: 700px) {
+  .visual > .vk-identity,
+  .visual > .market-controls,
+  .visual > .checklist,
+  .visual > .research-note,
+  .visual > .maptag {
+    inset: auto 10px 10px auto;
+    width: min(74%, 220px);
+    padding: 8px 10px;
+  }
+  .visual > .maptag { min-height: 38px; }
+}
