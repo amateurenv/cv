@@ -18,7 +18,7 @@
   function readCard(id) {
     if (!validId.test(id || '')) return Promise.reject(new Error('Invalid card id'));
     return Promise.all([
-      fetch(new URL('cards/' + id + '/card.json', root), { credentials: 'same-origin' }).then(function (response) {
+      fetch(new URL('cards/' + id + '/card.json', root), { credentials: 'same-origin', cache: 'no-store' }).then(function (response) {
         if (!response.ok) throw new Error('Card metadata unavailable');
         return response.json();
       }), dictionary

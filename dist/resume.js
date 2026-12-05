@@ -4,7 +4,7 @@
   var configUrl = new URL('cards/resume/card.json', root);
   var copyUrl = new URL('site-texts.json', root);
   Promise.all([
-    fetch(configUrl, { credentials: 'same-origin' }).then(function (response) {
+    fetch(configUrl, { credentials: 'same-origin', cache: 'no-store' }).then(function (response) {
       if (!response.ok) throw new Error('Resume configuration is unavailable');
       return response.json();
     }),
