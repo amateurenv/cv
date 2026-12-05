@@ -1,0 +1,18 @@
+{
+  "title": "VK Шаги",
+  "category": "UX-ИССЛЕДОВАНИЕ",
+  "description": "Интервью и юзабилити-тестирование: мотивация пользователей, сценарии использования и сложности в интерфейсе.",
+  "visualLabel": "ИССЛЕДОВАНИЕ СЕРВИСА",
+  "action": "Смотреть презентацию",
+  "route": "vk/",
+  "pageTitle": "VK Шаги",
+  "preview": "preview.jpg",
+  "downloadName": "Кейс_UX_исследования_VK_Шаги_Миронов_Никита.pptx",
+  "slidesPath": "slides/vk/slide-{page}.jpg",
+  "slideCount": 31,
+  "pdfFile": "document.pdf",
+  "downloadFile": "document.pptx",
+  "slideNumberWidth": 2,
+  "viewerType": "slides",
+  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ"
+}

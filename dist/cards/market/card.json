@@ -1,0 +1,18 @@
+{
+  "title": "Ярмарка Мастеров",
+  "category": "ЮЗАБИЛИТИ · АНАЛИЗ",
+  "description": "Проблемы навигации, поиска и фильтрации в пользовательском сценарии и предложения по их решению.",
+  "visualLabel": "АНАЛИЗ ИНТЕРФЕЙСА",
+  "action": "Смотреть презентацию",
+  "route": "market/",
+  "pageTitle": "Ярмарка Мастеров",
+  "preview": "preview.jpg",
+  "downloadName": "Кейс_UX_проблем_Ярмарка_Мастеров_Никита_Миронов.pptx",
+  "slidesPath": "slides/market/slide-{page}.jpg",
+  "slideCount": 5,
+  "pdfFile": "document.pdf",
+  "downloadFile": "document.pptx",
+  "slideNumberWidth": 0,
+  "viewerType": "slides",
+  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ"
+}

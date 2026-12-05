@@ -1,0 +1,54 @@
+/* Единые компактные размеры для элементов управления. */
+.button, .home-button, .viewer .controls button {
+  font-family: inherit;
+  font-size: .85rem;
+  font-weight: 600;
+  line-height: 1.25;
+  border-radius: 4px;
+}
+.button { padding: 10px 15px; }
+header.viewer-head .viewer-actions .button,
+header.viewer-head .actions .button {
+  color: #263027;
+  background: #fff;
+  border: 1px solid #aeb8ad;
+  box-shadow: none;
+}
+header.viewer-head .viewer-actions .button:hover,
+header.viewer-head .actions .button:hover { background: #f7f8f5; }
+header.viewer-head .viewer-actions .button:active,
+header.viewer-head .actions .button:active { background: #eef0ec; }
+.home-button { min-height: 40px; padding: 8px 13px; }
+.viewer .controls { gap: 12px; margin: 14px auto; }
+.viewer .controls button { min-width: 70px; min-height: 40px; padding: 8px 12px; color: #202720; background: #fff; border: 1px solid #aeb8ad; }
+.viewer .controls button:disabled { opacity: .4; }
+.viewer .home-bottom { margin: 8px 0 20px; }
+.viewer .zoom-link { margin: 6px auto 0; }
+.viewer .zoom-link a { min-height: 40px; padding: 8px 10px; font-size: .85rem; font-weight: 600; }
+header.viewer-head .viewer-actions a, header.viewer-head .actions a { font-size: .85rem; }
+header.viewer-head .viewer-actions .button, header.viewer-head .actions .button { min-height: 40px; padding: 7px 12px; }
+.back-to-top { width: 48px; height: 48px; min-height: 48px; }
+.back-to-top svg { width: 21px; height: 21px; }
+@media (max-width: 700px) {
+  header.viewer-head .viewer-actions a, header.viewer-head .actions a { font-size: clamp(.65rem, 2.8vw, .8rem); }
+  header.viewer-head .viewer-actions .button, header.viewer-head .actions .button { min-height: 36px; padding: 6px 9px; }
+  .viewer .controls button { min-width: 64px; min-height: 40px; padding: 7px 10px; font-size: .82rem; }
+  .viewer .home-button, .viewer .zoom-link a { min-height: 40px; font-size: .82rem; }
+}
+@media (pointer: coarse) {
+  header.viewer-head .viewer-actions .button, header.viewer-head .actions .button { min-height: 40px; }
+  .viewer .controls button, .viewer .home-button, .viewer .zoom-link a { min-height: 40px; }
+}
+@media (max-width: 700px) {
+  header.viewer-head .viewer-actions a, header.viewer-head .actions a { font-size: .78rem; }
+  header.viewer-head .viewer-actions .button, header.viewer-head .actions .button { min-height: 36px; padding: 6px 9px; }
+  .viewer .controls button { min-width: 64px; min-height: 40px; padding: 7px 10px; font-size: .82rem; }
+  .viewer .home-button, .viewer .zoom-link a { min-height: 40px; font-size: .82rem; }
+}
+
+/* Stronger text and control contrast. */
+.home-button, .viewer .controls button,
+.viewer .zoom-link a, header.viewer-head .viewer-actions a,
+header.viewer-head .actions a { color: #202720; }
+.intro .button { color: #fff; }
+.viewer .controls button:disabled { color: #697169; opacity: .62; }

@@ -1,0 +1,11 @@
+{
+  "title": "Моё резюме",
+  "pageTitle": "Резюме · Никита Миронов",
+  "category": "UX-ИССЛЕДОВАТЕЛЬ",
+  "description": "Опыт, навыки и контакты в одном документе.",
+  "route": "resume/",
+  "preview": "preview.jpg",
+  "document": "resume.pdf",
+  "downloadName": "Mironov_Nikita_UX_Researcher.pdf",
+  "pagePreview": "page-01.jpg"
+}

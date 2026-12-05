@@ -1,0 +1,18 @@
+{
+  "title": "Задание для InfoTeCS",
+  "category": "UX-ИССЛЕДОВАНИЕ · ПЛАНИРОВАНИЕ",
+  "description": "Планы исследований, гипотезы и материалы для трёх задач: от поиска ПО в каталоге до теста корпоративного портала.",
+  "visualLabel": "ТЕСТОВОЕ ЗАДАНИЕ · INFOTECS",
+  "action": "Смотреть работу",
+  "route": "infotecs/",
+  "pageTitle": "Планирование UX-исследований",
+  "preview": "preview.jpg",
+  "downloadName": "Test_assignment_for_InfoTeCS_Mironov_Nikita_UX_Research.pdf",
+  "pdfFile": "document.pdf",
+  "slideNumberWidth": 0,
+  "viewerType": "diploma",
+  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ",
+  "diplomaPath": "slides/infotecs/page-{page}.jpg",
+  "diplomaPageCount": 7,
+  "downloadFile": "document.pdf"
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <base href="../">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Резюме · Никита Миронов</title>
+  <link rel="stylesheet" href="style.css?v=cards10">
+  <link rel="stylesheet" href="responsive.css?v=typography7">
+  <link rel="stylesheet" href="shared-header.css?v=contrast9">
+  <link rel="stylesheet" href="buttons.css?v=contrast10">
+  <style>
+    body { background:#e8ebe6; }
+    .resume-viewer { max-width:1180px; margin:auto; padding:20px 24px; }
+    .resume-page-image { display:block; width:100%; height:auto; margin:0 auto; border:1px solid #d7dcd5; background:#fff; box-shadow:0 6px 25px #0002; }
+    .resume-viewer .home-bottom { margin-top:14px; }
+    @media(max-width:700px) { .resume-viewer { padding:14px; } }
+  </style>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <script src="shared-header.js?v=3"></script>
+  <header class="viewer-head" data-resume-id="resume">
+    <h1 id="resume-title">Моё резюме</h1>
+    <div class="viewer-actions">
+      <a id="resume-open" target="_blank" rel="noopener">Открыть PDF</a>
+      <a id="resume-download" class="button" download>Скачать PDF</a>
+    </div>
+  </header>
+  <main class="viewer resume-viewer">
+    <img class="resume-page-image" id="resume-page" alt="Резюме Никиты Миронова">
+    <div class="home-bottom"><a class="home-button" href="./">На главную</a></div>
+  </main>
+  <script src="resume.js?v=2"></script>
+  <script src="navigation.js"></script>
+<script src="site-texts.js?v=1"></script></body>
+</html>

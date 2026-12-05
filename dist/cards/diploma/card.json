@@ -1,0 +1,17 @@
+{
+  "title": "Диплом",
+  "category": "ДИПЛОМНАЯ РАБОТА",
+  "description": "Читайте дипломную работу в браузере или скачайте исходный документ.",
+  "visualLabel": "ДИПЛОМНАЯ РАБОТА",
+  "action": "Читать диплом",
+  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ",
+  "route": "diploma/",
+  "pageTitle": "Дипломная работа",
+  "preview": "preview.jpg",
+  "pdfFile": "document.pdf",
+  "downloadFile": "document.docx",
+  "downloadName": "Миронов_ВКР.docx",
+  "viewerType": "diploma",
+  "diplomaPath": "slides/diploma/page-{page}.jpg",
+  "diplomaPageCount": 66
+}
