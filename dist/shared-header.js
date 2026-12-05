@@ -1,7 +1,8 @@
 (function () {
   'use strict';
   var root = new URL('.', document.currentScript.src);
-  var portfolio = new URL('portfolio/', root);
+  var portfolio = new URL('./', root);
+  var resumePage = new URL('resume/', root);
   var header = document.createElement('header');
   header.className = 'site-header';
   var brand = document.createElement('a');
@@ -16,7 +17,7 @@
     });
     nav.appendChild(a);
   }
-  var resume = document.createElement('a'); resume.className = 'resume-placeholder'; resume.href = root.href;
+  var resume = document.createElement('a'); resume.className = 'resume-placeholder'; resume.href = resumePage.href;
   header.append(brand, nav); document.currentScript.replaceWith(header);
   fetch(new URL('site-texts.json', root), { credentials: 'same-origin', cache: 'no-store' }).then(function (response) {
     if (!response.ok) throw new Error('Text dictionary unavailable');
