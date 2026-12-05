@@ -122,3 +122,115 @@ header.site-header nav, header.site-header .brand { color: #20231f; }
   .visual .search, .visual .checklist, .visual .research-note { left:12px; width:52%; }
   .visual .filter { left:8%; width:42%; }
 }
+
+/* Compact, quieter overlays for project previews. */
+.visual-label:empty { display: none; }
+.visual .vk-identity,
+.visual .market-controls {
+  position: absolute;
+  z-index: 2;
+  color: #202720;
+  background: rgba(252, 253, 250, .88);
+  border: 1px solid rgba(255, 255, 255, .92);
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .13);
+  backdrop-filter: blur(1.25px);
+  -webkit-backdrop-filter: blur(1.25px);
+}
+.visual .vk-identity {
+  top: 14px;
+  right: 14px;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+.visual .vk-identity .mark,
+.visual .vk-identity .step {
+  position: static;
+  inset: auto;
+  transform: none;
+  margin: 0;
+  padding: 0;
+  color: #202720;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.visual .vk-identity .mark { font-size: 1rem; letter-spacing: -.04em; }
+.visual .vk-identity .step { font-size: 1.22rem; line-height: 1.1; }
+.visual .vk-identity .step small {
+  display: inline;
+  margin-left: 3px;
+  color: #465047;
+  font-size: .72rem;
+  font-weight: 500;
+}
+.visual .market-controls {
+  top: 14px;
+  left: 14px;
+  display: grid;
+  width: min(260px, 48%);
+  padding: 10px 12px;
+}
+.visual .market-controls .search,
+.visual .market-controls .filter {
+  position: relative;
+  inset: auto;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  color: #202720;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  font-size: .8rem;
+  line-height: 1.35;
+}
+.visual .market-controls .search {
+  padding-bottom: 7px;
+  border-bottom: 1px solid rgba(70, 80, 71, .2);
+  white-space: nowrap;
+}
+.visual .market-controls .search span { color: #465047; }
+.visual .market-controls .filter { display: grid; gap: 4px; padding-top: 6px; }
+.visual .market-controls .filter b { font-size: .9rem; }
+.visual .market-controls .line { height: 2px; margin-top: 2px; }
+.visual .checklist {
+  top: 14px;
+  left: 14px;
+  width: min(255px, 48%);
+  padding: 10px 13px;
+  gap: 6px;
+  font-size: .86rem;
+  line-height: 1.25;
+}
+.visual .checklist i { margin-right: 6px; }
+.visual .research-note {
+  top: 14px;
+  left: 14px;
+  width: min(255px, 48%);
+  padding: 11px 14px;
+  gap: 6px;
+}
+.visual .research-note span { font-size: .62rem; }
+.visual .research-note strong { font-size: 1.05rem; line-height: 1.12; }
+.visual .research-note small { font-size: .72rem; }
+.visual .visual-label { padding: 5px 8px; font-size: .58rem; }
+@media (max-width: 700px) {
+  .visual .vk-identity { top: 10px; right: 10px; gap: 7px; padding: 7px 10px; }
+  .visual .vk-identity .step { font-size: 1.08rem; }
+  .visual .market-controls { top: 10px; left: 10px; width: min(235px, 58%); padding: 8px 10px; }
+  .visual .market-controls .search { font-size: .74rem; }
+  .visual .market-controls .filter { font-size: .74rem; }
+  .visual .market-controls .filter b { font-size: .82rem; }
+  .visual .checklist, .visual .research-note { top: 10px; left: 10px; width: min(240px, 55%); }
+}

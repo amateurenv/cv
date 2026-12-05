@@ -58,7 +58,7 @@
     "vk": {
       "title": "VK Шаги",
       "category": "UX-ИССЛЕДОВАНИЕ",
-      "visualLabel": "ИССЛЕДОВАНИЕ СЕРВИСА",
+      "visualLabel": "",
       "action": "Смотреть презентацию",
       "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ",
       "mark": "VK",
@@ -80,7 +80,7 @@
     "crowd": {
       "title": "CrowdTesting",
       "category": "ЮЗАБИЛИТИ · АНАЛИЗ",
-      "visualLabel": "ЮЗАБИЛИТИ-АНАЛИЗ",
+      "visualLabel": "",
       "action": "Смотреть презентацию",
       "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ",
       "checklist": [
@@ -93,7 +93,7 @@
     "infotecs": {
       "title": "Задание для InfoTeCS",
       "category": "UX-ИССЛЕДОВАНИЕ · ПЛАНИРОВАНИЕ",
-      "visualLabel": "ТЕСТОВОЕ ЗАДАНИЕ · INFOTECS",
+      "visualLabel": "",
       "action": "Смотреть работу",
       "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ",
       "visualType": "UX / RESEARCH",
