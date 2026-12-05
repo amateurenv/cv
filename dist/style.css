@@ -234,3 +234,10 @@ header.site-header nav, header.site-header .brand { color: #20231f; }
   .visual .market-controls .filter b { font-size: .82rem; }
   .visual .checklist, .visual .research-note { top: 10px; left: 10px; width: min(240px, 55%); }
 }
+/* Keep every frosted preview overlay legible without washing out its image. */
+.visual .mark, .visual .visual-label, .visual .maptag,
+.visual .step, .visual .search, .visual .filter,
+.visual .checklist, .visual .research-note {
+  backdrop-filter: blur(1.25px);
+  -webkit-backdrop-filter: blur(1.25px);
+}
