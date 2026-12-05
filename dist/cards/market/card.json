@@ -3,7 +3,7 @@
   "category": "ЮЗАБИЛИТИ · АНАЛИЗ",
   "description": "Проблемы навигации, поиска и фильтрации в пользовательском сценарии и предложения по их решению.",
   "visualLabel": "АНАЛИЗ ИНТЕРФЕЙСА",
-  "action": "Смотреть презентацию",
+  "action": "Открыть проект",
   "route": "market/",
   "pageTitle": "Ярмарка Мастеров",
   "preview": "preview.jpg",
@@ -14,5 +14,5 @@
   "downloadFile": "document.pptx",
   "slideNumberWidth": 0,
   "viewerType": "slides",
-  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ"
+  "actionHint": ""
 }

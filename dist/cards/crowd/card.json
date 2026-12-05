@@ -3,7 +3,7 @@
   "category": "ЮЗАБИЛИТИ · АНАЛИЗ",
   "description": "Анализ пользовательского сценария: выявленные сложности, их последствия и варианты улучшения интерфейса.",
   "visualLabel": "ЮЗАБИЛИТИ-АНАЛИЗ",
-  "action": "Смотреть презентацию",
+  "action": "Открыть проект",
   "route": "crowd/",
   "pageTitle": "CrowdTesting",
   "preview": "preview.jpg",
@@ -14,5 +14,5 @@
   "downloadFile": "document.pptx",
   "slideNumberWidth": 0,
   "viewerType": "slides",
-  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ"
+  "actionHint": ""
 }

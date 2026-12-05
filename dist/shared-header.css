@@ -38,3 +38,22 @@
 .intro-actions .resume-cta { background: #657766; }
 .intro-actions .works-cta { background: #717774; }
 @media (max-width: 700px) { .intro-actions { margin-top: 20px; gap: 9px; } .intro-actions .button { width: min(230px, 100%); min-height: 46px; } }
+
+/* Make the sole navigation item easier to spot without increasing header height. */
+.site-header nav a {
+  color: #405343;
+  font-weight: 650;
+  text-decoration: underline;
+  text-decoration-color: #9baa9a;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+/* Keep the resume CTA clearly primary and soften the secondary action. */
+.intro-actions .resume-cta { background: #4f644f; }
+.intro-actions .works-cta {
+  background: rgba(76, 86, 79, .86);
+  border: 1px solid rgba(32, 39, 32, .15);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+}

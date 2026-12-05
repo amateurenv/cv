@@ -3,7 +3,7 @@
   "category": "UX-ИССЛЕДОВАНИЕ · ПЛАНИРОВАНИЕ",
   "description": "Планы исследований, гипотезы и материалы для трёх задач: от поиска ПО в каталоге до теста корпоративного портала.",
   "visualLabel": "ТЕСТОВОЕ ЗАДАНИЕ · INFOTECS",
-  "action": "Смотреть работу",
+  "action": "Открыть проект",
   "route": "infotecs/",
   "pageTitle": "Планирование UX-исследований",
   "preview": "preview.jpg",
@@ -11,7 +11,7 @@
   "pdfFile": "document.pdf",
   "slideNumberWidth": 0,
   "viewerType": "diploma",
-  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ",
+  "actionHint": "",
   "diplomaPath": "slides/infotecs/page-{page}.jpg",
   "diplomaPageCount": 7,
   "downloadFile": "document.pdf"

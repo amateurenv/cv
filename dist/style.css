@@ -241,3 +241,35 @@ header.site-header nav, header.site-header .brand { color: #20231f; }
   backdrop-filter: blur(1.25px);
   -webkit-backdrop-filter: blur(1.25px);
 }
+
+/* Card footers use one clear action; empty secondary labels stay hidden. */
+.file span:empty { display: none; }
+
+/* Compact, centered value column for contacts on narrow screens. */
+@media (max-width: 700px) {
+  .contacts a {
+    display: grid;
+    grid-template-columns: minmax(64px, 80px) minmax(0, 1fr);
+    gap: 8px;
+    align-items: center;
+  }
+  .contacts a .contact-label { min-width: 0; }
+  .contacts a .contact-value {
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Enforce the lighter blur on all preview overlays across browser engines. */
+.visual .mark, .visual .visual-label, .visual .maptag,
+.visual .step, .visual .search, .visual .filter,
+.visual .checklist, .visual .research-note,
+.visual .vk-identity, .visual .market-controls {
+  backdrop-filter: blur(1px) !important;
+  -webkit-backdrop-filter: blur(1px) !important;
+}
+.visual .vk-identity .mark, .visual .vk-identity .step,
+.visual .market-controls .search, .visual .market-controls .filter {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}

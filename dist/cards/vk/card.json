@@ -3,7 +3,7 @@
   "category": "UX-ИССЛЕДОВАНИЕ",
   "description": "Интервью и юзабилити-тестирование: мотивация пользователей, сценарии использования и сложности в интерфейсе.",
   "visualLabel": "ИССЛЕДОВАНИЕ СЕРВИСА",
-  "action": "Смотреть презентацию",
+  "action": "Открыть проект",
   "route": "vk/",
   "pageTitle": "VK Шаги",
   "preview": "preview.jpg",
@@ -14,5 +14,5 @@
   "downloadFile": "document.pptx",
   "slideNumberWidth": 2,
   "viewerType": "slides",
-  "actionHint": "ПРОСМОТР И СКАЧИВАНИЕ"
+  "actionHint": ""
 }
