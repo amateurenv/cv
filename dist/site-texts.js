@@ -17,7 +17,7 @@
     var isRoot = path === root.pathname || path === root.pathname + 'index.html';
     var isResume = path.indexOf('/resume/') !== -1 || (isRoot && document.querySelector('[data-resume-id="resume"]'));
     if (isResume) document.title = get(copy, 'resume.title') || document.title;
-    else if (isRoot || path === root.pathname + 'portfolio.html') document.title = get(copy, 'site.title') || document.title;
+    else if (isRoot || path === root.pathname + 'portfolio/') document.title = get(copy, 'site.title') || document.title;
     else if (path.indexOf('/project/') !== -1) document.title = get(copy, 'project.title') || document.title;
     else if (path.indexOf('/map/') !== -1) document.title = copy.cards['acoustic-map'].pageTitle || document.title;
     set('.intro .eyebrow', 'home.heroEyebrow');

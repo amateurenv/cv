@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   var root = new URL('.', document.currentScript.src);
-  var portfolio = new URL('portfolio.html', root);
+  var portfolio = new URL('portfolio/', root);
   var header = document.createElement('header');
   header.className = 'site-header';
   var brand = document.createElement('a');
