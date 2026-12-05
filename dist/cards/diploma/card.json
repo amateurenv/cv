@@ -13,5 +13,6 @@
   "downloadName": "Миронов_ВКР.docx",
   "viewerType": "diploma",
   "diplomaPath": "slides/diploma/page-{page}.jpg",
-  "diplomaPageCount": 66
+  "diplomaPageCount": 66,
+  "diplomaPageNumberWidth": 2
 }
