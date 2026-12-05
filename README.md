@@ -8,7 +8,8 @@
 
 ```text
 dist/
-├── index.html              # Главная страница
+├── index.html              # Короткая страница резюме по адресу /cv/
+├── portfolio.html          # Главная страница портфолио
 ├── style.css               # Основные стили
 ├── responsive.css          # Адаптивная верстка
 ├── shared-header.*         # Общая шапка
@@ -100,7 +101,7 @@ server {
 
 ## GitHub Pages
 
-Репозиторий `cv` публикует содержимое `dist/` через GitHub Actions. После отправки ветки `main` workflow из `.github/workflows/pages.yml` загружает статический сайт в GitHub Pages. Адрес сайта: `https://amateurenv.github.io/cv/`.
+Репозиторий `cv` публикует содержимое `dist/` через GitHub Actions. Короткий адрес `https://amateurenv.github.io/cv/` открывает резюме. Портфолио находится по адресу `https://amateurenv.github.io/cv/portfolio.html`. После отправки ветки `main` workflow из `.github/workflows/pages.yml` автоматически публикует изменения.
 
 Для публичной ссылки репозиторий и страница должны быть доступны посетителям. Поэтому файлы резюме, контакты и материалы проектов будут открываться без входа в GitHub.
 
