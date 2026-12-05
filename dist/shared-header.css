@@ -1,7 +1,7 @@
 .site-header{box-sizing:border-box;position:sticky;top:0;z-index:30;background:#f8f9f6;color:#20211f;width:100%;max-width:1240px;height:56px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dedfd9;font-family:Inter,Arial,sans-serif}
-.site-header a{color:inherit;text-decoration:none}.site-header .brand{font-weight:800;font-size:.95rem;letter-spacing:.04em;white-space:nowrap}.site-header .brand span{color:#858980;font-weight:500}.site-header nav{display:flex;align-items:center;gap:34px;font-size:.9rem}.site-header nav a,.site-header nav .resume-placeholder{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:0;border:0;background:transparent;color:#20211f;font:inherit;line-height:1.4;white-space:nowrap;-webkit-text-fill-color:currentColor;opacity:1}.site-header .resume-placeholder{cursor:pointer}.site-header .resume-placeholder:hover{color:#506750}
+.site-header a{color:inherit;text-decoration:none}.site-header .brand{font-weight:800;font-size:.95rem;letter-spacing:.04em;white-space:nowrap}.site-header .brand span{color:#858980;font-weight:500}.site-header nav{display:flex;align-items:center;gap:34px;font-size:.9rem}.site-header nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:0;border:0;background:transparent;color:#20211f;font:inherit;line-height:1.4;white-space:nowrap;-webkit-text-fill-color:currentColor;opacity:1}
 @media(max-width:700px){.site-header{height:52px;min-height:52px;padding:4px 12px;gap:8px;flex-wrap:nowrap}.site-header .brand{flex:0 1 auto;min-width:0;font-size:clamp(.58rem,2.8vw,.82rem);letter-spacing:0}.site-header .brand span{display:none}.site-header nav{flex:0 0 auto;width:auto;gap:clamp(7px,2vw,14px);font-size:clamp(.58rem,2.7vw,.9rem)}}
-@media(max-width:700px){header.site-header nav{width:auto;flex:0 0 auto;justify-content:initial;gap:clamp(7px,2vw,14px);font-size:clamp(.58rem,2.7vw,.9rem)}header.site-header .resume-placeholder{padding:0;font:inherit}}
+@media(max-width:700px){header.site-header nav{width:auto;flex:0 0 auto;justify-content:initial;gap:clamp(7px,2vw,14px);font-size:clamp(.58rem,2.7vw,.9rem)}}
 
 /* Improve contrast of shared navigation and viewer labels. */
 .site-header, .site-header a { color: #20231f; }
@@ -27,3 +27,14 @@
   border-bottom: 1px solid #dedfd9;
   pointer-events: none;
 }
+
+
+/* Keep only the contact item in the shared navigation. */
+.site-header nav { gap: 0; }
+
+/* Two equal calls to action in the intro, with quiet portfolio colors. */
+.intro-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 24px; }
+.intro-actions .button { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; width: 230px; min-height: 48px; margin: 0; padding: 11px 16px; border-radius: 4px; color: #fff; font-size: 1rem; line-height: 1.25; text-align: center; }
+.intro-actions .resume-cta { background: #657766; }
+.intro-actions .works-cta { background: #717774; }
+@media (max-width: 700px) { .intro-actions { margin-top: 20px; gap: 9px; } .intro-actions .button { width: min(230px, 100%); min-height: 46px; } }

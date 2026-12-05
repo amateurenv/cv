@@ -27,7 +27,9 @@
       var accent = document.createElement('em'); accent.textContent = copy.home.heroAccent;
       hero.replaceChildren(document.createTextNode(copy.home.heroTitle), document.createElement('br'), accent);
     }
-    set('.intro .lead', 'home.heroLead'); set('.intro .button', 'home.heroAction');
+    set('.intro .lead', 'home.heroLead');
+    set('.intro-actions .resume-cta', 'site.navResume');
+    set('.intro-actions .works-cta', 'home.heroAction');
     set('.sectionhead .eyebrow', 'home.portfolioLabel'); set('.sectionhead > p', 'home.portfolioDescription');
     var portfolioDescription = document.querySelector('.sectionhead > p'); if (portfolioDescription) portfolioDescription.style.whiteSpace = 'pre-line';
     set('.about > div:first-child .eyebrow', 'home.aboutLabel');

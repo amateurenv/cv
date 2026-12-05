@@ -2,7 +2,6 @@
   'use strict';
   var root = new URL('.', document.currentScript.src);
   var portfolio = new URL('./', root);
-  var resumePage = new URL('resume/', root);
   var header = document.createElement('header');
   header.className = 'site-header';
   var brand = document.createElement('a');
@@ -17,7 +16,6 @@
     });
     nav.appendChild(a);
   }
-  var resume = document.createElement('a'); resume.className = 'resume-placeholder'; resume.href = resumePage.href;
   header.append(brand, nav); document.currentScript.replaceWith(header);
   fetch(new URL('site-texts.json', root), { credentials: 'same-origin', cache: 'no-store' }).then(function (response) {
     if (!response.ok) throw new Error('Text dictionary unavailable');
@@ -26,13 +24,12 @@
     brand.textContent = copy.site.brand + ' ';
     suffix.textContent = copy.site.brandSuffix;
     brand.appendChild(suffix);
-    link(copy.site.navWorks, 'projects'); link(copy.site.navContacts, 'contacts');
-    resume.textContent = copy.site.navResume; nav.appendChild(resume);
+    link(copy.site.navContacts, 'contacts');
     if (location.pathname === root.pathname && document.querySelector('[data-resume-id="resume"]')) document.title = copy.resume.title;
     else if (location.pathname === root.pathname) document.title = copy.site.title;
   }).catch(function () {
     brand.textContent = 'НИКИТА МИРОНОВ ';
     suffix.textContent = '/ ПОРТФОЛИО'; brand.appendChild(suffix);
-    link('Работы', 'projects'); link('Контакты', 'contacts'); resume.textContent = 'Моё резюме'; nav.appendChild(resume);
+    link('Контакты', 'contacts');
   });
 }());
